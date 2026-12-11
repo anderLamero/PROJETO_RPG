@@ -354,7 +354,7 @@ if ($procentagem_hp >= 60) {
                 <div class="perfil-nome"><?php echo htmlspecialchars($heroi['nome']); ?></div>
 
                 <div class="perfil-badges">
-                    <span class="badge badge-classe">⚔️ <?php echo htmlspecialchars($heroi['classe']); ?></span>
+                    <span class="badge badge-classe">😁😁😀 <?php echo htmlspecialchars($heroi['classe']); ?></span>
                     <span class="badge badge-raca">🌍 <?php echo htmlspecialchars($heroi['raca']); ?></span>
                     <span class="badge badge-nivel">⭐ Nível <?php echo htmlspecialchars($heroi['nivel']); ?></span>
                 </div>
