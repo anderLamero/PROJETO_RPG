@@ -1,0 +1,4 @@
+conexao.php
+uploads/*
+!uploads/.gitkeep
+thumbs.db
